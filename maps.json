@@ -1026,5 +1026,17 @@
   "author": "Andre Vogellmann & LuizPVDK",
   "author_url": "https://github.com/Vogellmann",
   "description": "All of Curitiba as one miniature, painted by a Qwen model from Google's 3D map, with capybaras by the lake in Parque Barigui and a bi-articulated bus calling at its tube station."
+ },
+ {
+  "id": "utrecht",
+  "city": "Utrecht",
+  "country": "Netherlands",
+  "lat": 52.09,
+  "lon": 5.105,
+  "title": "Tiny Utrecht",
+  "url": "https://tiny-utrecht.janjs.dev/",
+  "author": "Jan J. Serra",
+  "author_url": "https://janjs.dev",
+  "description": "The whole city of Utrecht as one zoomable paper-craft map, drawn by a FLUX.2 LoRA from Google's 3D map, with paper boats on the canals and live Utrecht weather."
  }
 ]
