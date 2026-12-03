@@ -1026,5 +1026,18 @@
   "author": "Andre Vogellmann & LuizPVDK",
   "author_url": "https://github.com/Vogellmann",
   "description": "All of Curitiba as one miniature, painted by a Qwen model from Google's 3D map, with capybaras by the lake in Parque Barigui and a bi-articulated bus calling at its tube station."
+ },
+ {
+  "id": "small-austin",
+  "city": "Austin",
+  "country": "United States",
+  "lat": 30.2672,
+  "lon": -97.7431,
+  "title": "Small Austin",
+  "url": "https://smallaustin.com/",
+  "author": "Matt Prusak",
+  "author_url": "https://x.com/MattPrusak",
+  "launched": "2026-12-03",
+  "description": "Greater Austin as one 7.7-gigapixel hand-inked isometric map painted locally on Apple Silicon with FLUX.2 Klein from Google's 3D tiles, with live CapMetro buses, AUS airport radar, Congress Avenue bats, tiny robotaxis, and 150 local startups."
  }
 ]
