@@ -1026,5 +1026,19 @@
   "author": "Andre Vogellmann & LuizPVDK",
   "author_url": "https://github.com/Vogellmann",
   "description": "All of Curitiba as one miniature, painted by a Qwen model from Google's 3D map, with capybaras by the lake in Parque Barigui and a bi-articulated bus calling at its tube station."
+ },
+ {
+  "id": "chicago",
+  "city": "Chicago",
+  "country": "United States",
+  "lat": 41.882,
+  "lon": -87.627,
+  "title": "tiny chicago",
+  "url": "https://tinychicago.com/",
+  "author": "Pranav Karra",
+  "author_url": "https://pranavkarra.me",
+  "launched": "2026-11-25",
+  "description": "Downtown Chicago as one isometric illustrated map that turns between eight headings in 3D, painted by image models from Google's 3D map.",
+  "wip": true
  }
 ]
