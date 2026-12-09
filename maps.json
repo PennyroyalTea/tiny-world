@@ -1026,5 +1026,19 @@
   "author": "Andre Vogellmann & LuizPVDK",
   "author_url": "https://github.com/Vogellmann",
   "description": "All of Curitiba as one miniature, painted by a Qwen model from Google's 3D map, with capybaras by the lake in Parque Barigui and a bi-articulated bus calling at its tube station."
- }
+ },
+ {
+ "id": "venice-cityscrolls",
+ "city": "Venice",
+ "country": "Italy",
+ "lat": 45.433,
+ "lon": 12.339,
+ "title": "Tiny Venice",
+ "url": "https://www.tinyvenice.com/",
+ "author": "Aleš Sršeň for CityScrolls",
+ "author_url": "https://srsen.me/",
+ "source_url": "https://www.cityscrolls.com/venice/",
+ "launched": "2026-12-08",
+ "description": "Venice and its lagoon reimagined as a beautifully painted miniature world, using isometric Google Earth imagery and a fine-tuned Qwen model."
+}
 ]
