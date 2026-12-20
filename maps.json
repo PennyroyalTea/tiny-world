@@ -1078,5 +1078,18 @@
   "author_url": "https://x.com/cpdis",
   "launched": "2026-11-17",
   "description": "Greater Perth from Mindarie to Henderson and out to Rottnest, redrawn tile by tile from Google's 3D map by a small image model trained on the city, with ferries on the Swan, games at Optus Stadium and Perth's own daylight and weather."
+ },
+ {
+  "id": "montreal-spare",
+  "city": "Montreal",
+  "country": "Canada",
+  "lat": 45.535,
+  "lon": -73.655,
+  "title": "Isometric Montréal",
+  "url": "https://map.rubric.sh/montreal",
+  "author": "Ted Spare",
+  "author_url": "https://tedspare.com",
+  "launched": "2026-11-26",
+  "description": "The entire island of Montréal (470.5 km²) as one isometric map, redrawn from Google 3D Tiles by a fine-tuned Qwen model, with scheduled STM and REM transit, pedestrians and live lu.ma events."
  }
 ]
