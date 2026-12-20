@@ -1144,5 +1144,19 @@
   "launched": "2026-11-25",
   "description": "Downtown Chicago as one isometric illustrated map that turns between eight headings in 3D, painted by image models from Google's 3D map.",
   "wip": true
+ },
+ {
+  "id": "venice-cityscrolls",
+  "city": "Venice",
+  "country": "Italy",
+  "lat": 45.433,
+  "lon": 12.339,
+  "title": "Tiny Venice",
+  "url": "https://www.tinyvenice.com/",
+  "author": "Aleš Sršeň for CityScrolls",
+  "author_url": "https://srsen.me/",
+  "source_url": "https://www.cityscrolls.com/venice/",
+  "launched": "2026-12-08",
+  "description": "Venice and its lagoon reimagined as a beautifully painted miniature world, using isometric Google Earth imagery and a fine-tuned Qwen model."
  }
 ]
