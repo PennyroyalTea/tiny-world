@@ -1158,5 +1158,17 @@
   "source_url": "https://www.cityscrolls.com/venice/",
   "launched": "2026-12-08",
   "description": "Venice and its lagoon reimagined as a beautifully painted miniature world, using isometric Google Earth imagery and a fine-tuned Qwen model."
+ },
+ {
+  "id": "zurich",
+  "city": "Zürich",
+  "country": "Switzerland",
+  "lat": 47.394,
+  "lon": 8.534,
+  "title": "tiny zürich",
+  "url": "https://tinyzurich.pages.dev/",
+  "author": "lordylike",
+  "description": "Zürich as one isometric pixel-art map, drawn by AI from swisstopo data, with every tram and train running to the real timetable.",
+  "wip": true
  }
 ]
