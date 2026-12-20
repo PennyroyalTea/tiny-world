@@ -1170,5 +1170,18 @@
   "author": "lordylike",
   "description": "Zürich as one isometric pixel-art map, drawn by AI from swisstopo data, with every tram and train running to the real timetable.",
   "wip": true
+ },
+ {
+  "id": "glasgow",
+  "city": "Glasgow",
+  "country": "United Kingdom",
+  "lat": 55.8489,
+  "lon": -4.25287,
+  "title": "TinyCity Glasgow",
+  "url": "https://glasgow.tinycity.cc/",
+  "author": "andym77dev",
+  "author_url": "https://github.com/andym77dev",
+  "launched": "2026-12-16",
+  "description": "Glasgow along the River Clyde, redrawn from Google's 3D imagery as a searchable isometric map with flying birds and 33 illustrated landmarks."
  }
 ]
