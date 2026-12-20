@@ -1065,5 +1065,18 @@
   "author_url": "https://x.com/nicolascavallin",
   "launched": "2026-11-14",
   "description": "Santa Fe as an isometric pixel-art map painted tile by tile by a fine-tuned Qwen model from Google's 3D map, with a featured places guide and a daily location game."
+ },
+ {
+  "id": "perth",
+  "city": "Perth",
+  "country": "Australia",
+  "lat": -31.952,
+  "lon": 115.861,
+  "title": "Tiny Perth",
+  "url": "https://www.tinyperth.com/",
+  "author": "Colin Dismuke",
+  "author_url": "https://x.com/cpdis",
+  "launched": "2026-11-17",
+  "description": "Greater Perth from Mindarie to Henderson and out to Rottnest, redrawn tile by tile from Google's 3D map by a small image model trained on the city, with ferries on the Swan, games at Optus Stadium and Perth's own daylight and weather."
  }
 ]
