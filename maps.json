@@ -399,8 +399,7 @@
   "author": "amm98d",
   "author_url": "https://github.com/amm98d",
   "launched": "2026-11-03",
-  "description": "Frankfurt as an isometric pixel-art map, redrawn from Google's 3D map with a Qwen image model, with street life on the river and roads. Starting with the skyline, the Altstadt and Sachsenhausen.",
-  "wip": true
+  "description": "Frankfurt as an isometric pixel-art map, redrawn from Google's 3D map with a Qwen image model, with street life on the rivers and roads."
  },
  {
   "id": "prague-kapler",
