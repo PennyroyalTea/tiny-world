@@ -1197,5 +1197,33 @@
   "source_url": "https://github.com/vandorena/tiny-logan",
   "launched": "2026-12-16",
   "description": "Brown University painted on a canvas, #EverTrue"
+ },
+ {
+  "id": "pixel-izmir",
+  "city": "Izmir",
+  "country": "Turkey",
+  "lat": 38.4237,
+  "lon": 27.1428,
+  "title": "Pixel Izmir",
+  "url": "https://pixelart.city/izmir",
+  "author": "Arif Çakıroğlu",
+  "author_url": "https://x.com/arifcakiroglu",
+  "source_url": "https://x.com/arifcakiroglu/status/2133885558522863674",
+  "launched": "2026-12-18",
+  "description": "Izmir in pixel art: the bay, the Kordon and the old city, part of a series that also covers Istanbul, Ephesus and Troy."
+ },
+ {
+  "id": "pixel-istanbul",
+  "city": "Istanbul",
+  "country": "Turkey",
+  "lat": 41.0122,
+  "lon": 28.976,
+  "title": "Pixel Istanbul",
+  "url": "https://pixelart.city/istanbul",
+  "author": "Arif Çakıroğlu",
+  "author_url": "https://x.com/arifcakiroglu",
+  "source_url": "https://x.com/arifcakiroglu/status/2133885558522863674",
+  "launched": "2026-12-18",
+  "description": "Istanbul in pixel art: Hagia Sophia, Topkapı Palace, the Blue Mosque, Galata Tower and the Bosphorus, with ferries, trams and a hundred thousand buildings from Sultanahmet to Kadıköy."
  }
 ]
