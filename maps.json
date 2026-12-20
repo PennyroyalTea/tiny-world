@@ -1130,5 +1130,19 @@
   "author_url": "https://x.com/MattPrusak",
   "launched": "2026-12-03",
   "description": "Greater Austin as one 7.7-gigapixel hand-inked isometric map painted locally on Apple Silicon with FLUX.2 Klein from Google's 3D tiles, with live CapMetro buses, AUS airport radar, Congress Avenue bats, tiny robotaxis, and 150 local startups."
+ },
+ {
+  "id": "chicago",
+  "city": "Chicago",
+  "country": "United States",
+  "lat": 41.882,
+  "lon": -87.627,
+  "title": "tiny chicago",
+  "url": "https://tinychicago.com/",
+  "author": "Pranav Karra",
+  "author_url": "https://pranavkarra.me",
+  "launched": "2026-11-25",
+  "description": "Downtown Chicago as one isometric illustrated map that turns between eight headings in 3D, painted by image models from Google's 3D map.",
+  "wip": true
  }
 ]
