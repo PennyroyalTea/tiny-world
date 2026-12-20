@@ -1224,5 +1224,18 @@
   "source_url": "https://x.com/arifcakiroglu/status/2133885558522863674",
   "launched": "2026-12-18",
   "description": "Istanbul in pixel art: Hagia Sophia, Topkapı Palace, the Blue Mosque, Galata Tower and the Bosphorus, with ferries, trams and a hundred thousand buildings from Sultanahmet to Kadıköy."
+ },
+ {
+  "id": "dubai",
+  "city": "Dubai",
+  "country": "United Arab Emirates",
+  "lat": 25.197,
+  "lon": 55.274,
+  "title": "Tiny Dubai",
+  "url": "https://tinydxb.com/",
+  "author": "Aazim Haque",
+  "author_url": "https://aazimhaque.com",
+  "description": "Dubai as a painted isometric map made from satellite imagery, with live flights, the metro, cars and the city's lights at night.",
+  "wip": true
  }
 ]
