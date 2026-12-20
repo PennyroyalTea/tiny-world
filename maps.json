@@ -1091,5 +1091,19 @@
   "author_url": "https://tedspare.com",
   "launched": "2026-11-26",
   "description": "The entire island of Montréal (470.5 km²) as one isometric map, redrawn from Google 3D Tiles by a fine-tuned Qwen model, with scheduled STM and REM transit, pedestrians and live lu.ma events."
+ },
+ {
+  "id": "nukus",
+  "city": "Nukus",
+  "country": "Uzbekistan",
+  "lat": 42.46,
+  "lon": 59.6025,
+  "title": "tiny nukus",
+  "url": "https://tinynukus.uz/",
+  "author": "Aydos",
+  "author_url": "https://t.me/aydossthoughts",
+  "source_url": "https://t.me/aydossthoughts/761",
+  "launched": "2026-11-27",
+  "description": "All of Nukus, Karakalpakstan, as one isometric pixel-art map drawn by code from OpenStreetMap, with 3D landmarks built from photos, weather, sound and lights at night."
  }
 ]
