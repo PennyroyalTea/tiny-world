@@ -1160,7 +1160,7 @@
  },
  {
   "id": "zurich",
-  "city": "Zürich",
+  "city": "Zurich",
   "country": "Switzerland",
   "lat": 47.394,
   "lon": 8.534,
@@ -1195,7 +1195,7 @@
   "author_url": "https://github.com/vandorena",
   "source_url": "https://github.com/vandorena/tiny-logan",
   "launched": "2026-12-16",
-  "description": "Brown University painted on a canvas, #EverTrue"
+  "description": "Brown University and Providence around it, from College Hill down to the harbour, as one painted isometric map."
  },
  {
   "id": "pixel-izmir",
