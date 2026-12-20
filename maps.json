@@ -1183,5 +1183,19 @@
   "author_url": "https://github.com/andym77dev",
   "launched": "2026-12-16",
   "description": "Glasgow along the River Clyde, redrawn from Google's 3D imagery as a searchable isometric map with flying birds and 33 illustrated landmarks."
+ },
+ {
+  "id": "brown",
+  "city": "Providence",
+  "country": "United States",
+  "lat": 41.826,
+  "lon": -71.403,
+  "title": "Tiny Brown",
+  "url": "https://brown.alexvd.dev/",
+  "author": "Alex Van Doren",
+  "author_url": "https://github.com/vandorena",
+  "source_url": "https://github.com/vandorena/tiny-logan",
+  "launched": "2026-12-16",
+  "description": "Brown University painted on a canvas, #EverTrue"
  }
 ]
