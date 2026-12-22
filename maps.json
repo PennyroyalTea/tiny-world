@@ -1237,5 +1237,18 @@
   "author_url": "https://aazimhaque.com",
   "description": "Dubai as a painted isometric map made from satellite imagery, with live flights, the metro, cars and the city's lights at night.",
   "wip": true
+ },
+ {
+  "id": "portland",
+  "city": "Portland",
+  "country": "United States",
+  "lat": 45.543,
+  "lon": -122.655,
+  "title": "Tiny PDX",
+  "url": "https://tinypdx.com/",
+  "author": "Joel Gaff, Jr.",
+  "author_url": "https://joelgaff.com/",
+  "launched": "2026-12-22",
+  "description": "All of Portland, Oregon from Forest Park to the Columbia, redrawn tile by tile by a fine-tuned image model on one laptop."
  }
 ]
