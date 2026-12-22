@@ -1237,5 +1237,18 @@
   "author_url": "https://aazimhaque.com",
   "description": "Dubai as a painted isometric map made from satellite imagery, with live flights, the metro, cars and the city's lights at night.",
   "wip": true
+ },
+ {
+  "id": "small-chicago",
+  "city": "Chicago",
+  "country": "United States",
+  "lat": 41.834,
+  "lon": -87.732,
+  "title": "Small Chicago",
+  "url": "https://smallchicago.app/",
+  "author": "s-nish",
+  "author_url": "https://github.com/s-nish",
+  "launched": "2026-12-07",
+  "description": "The whole City of Chicago as one hand-inked isometric map, painted by FLUX.2 Klein from Google's 3D map, with live 'L' trains, CTA buses, planes and weather."
  }
 ]
