@@ -1237,5 +1237,19 @@
   "author_url": "https://aazimhaque.com",
   "description": "Dubai as a painted isometric map made from satellite imagery, with live flights, the metro, cars and the city's lights at night.",
   "wip": true
+ },
+ {
+  "id": "munich",
+  "city": "Munich",
+  "country": "Germany",
+  "lat": 48.153,
+  "lon": 11.562,
+  "title": "Munich Pixel",
+  "url": "https://munich-pixel.pages.dev/",
+  "author": "Nicolò Campolongo",
+  "author_url": "https://github.com/Nicolaus93",
+  "source_url": "https://github.com/Nicolaus93/munich_pixel",
+  "launched": "2026-12-23",
+  "description": "Full metro Munich as one 786-megapixel isometric pixel-art map, from Allianz Arena and Olympiapark to Marienplatz, the English Garden, Nymphenburg and Perlacher Forst, redrawn from Google's 3D tiles by a fine-tuned Qwen-Image-Edit LoRA with 33 searchable landmarks."
  }
 ]
